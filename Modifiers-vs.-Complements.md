@@ -2,7 +2,9 @@ SimpleNLG distinguishes between three types of modifiers: front modifiers (which
 
 
 If you add or set a preModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
+
 `Heute expandieren wir.`
 
 Instead of leaving the sentence order as it is (what would be grammatically wrong):
+
 `Heute wir expandieren.`
