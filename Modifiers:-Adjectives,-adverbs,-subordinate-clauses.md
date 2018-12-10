@@ -6,7 +6,7 @@ You can add adjectives and adverbs as modifiers, but also other clause component
 
 If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
 
-`**Heute** expandieren wir.`
+`Heute expandieren wir.`
 
 This is not the case if you set a preModifier, which will leave the word order as it is.
 
@@ -23,4 +23,4 @@ System.out.println(output);
 ```
 
 If you add an adjective to a noun via add/setPreModifier, the adjective will be placed before the noun, and between the article and noun, if specified:
-`Der **große** Hund läuft.`
+`Der große Hund läuft.`
