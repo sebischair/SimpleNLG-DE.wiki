@@ -1,0 +1,8 @@
+SimpleNLG distinguishes between three types of modifiers: front modifiers (which go at the beginning of a phrase), pre-modifiers (which go immediately before the main noun or verb in a phrase), and post-modifiers (which go at the end of a phrase). You can directly specify where a modifier goes by using `addFrontModifier()`, `addPremodifier()`, or `addPostmodifier()`. If you use the more general `addModifier()`, then SimpleNLG will decide where to place your modifier. Modifiers can be specified for all types of phrases.
+
+
+If you add or set a preModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
+`Heute expandieren wir.`
+
+Instead of leaving the sentence order as it is (what would be grammatically wrong):
+`Heute wir expandieren.`
