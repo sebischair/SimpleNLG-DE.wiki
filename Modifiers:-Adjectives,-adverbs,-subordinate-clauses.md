@@ -8,9 +8,7 @@ If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word or
 
 `Heute expandieren wir.`
 
-This is not the case if you set a preModifier, which will leave the word order as it is:
-
-`Heute wir expandieren.`
+This is not the case if you set a preModifier, which will leave the word order as it is.
 
 Full example:
 ```
