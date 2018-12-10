@@ -1,0 +1,1 @@
+In German, there are several correct word orders in a sentence.
