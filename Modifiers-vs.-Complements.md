@@ -8,3 +8,12 @@ If you add or set a preModifier to a whole sentence (SPhraseSpec), the word orde
 Instead of leaving the sentence order as it is (what would be grammatically wrong):
 
 `Heute wir expandieren.`
+
+Full example:
+`SPhraseSpec sentence = nlgFactory.createClause();`
+`NPPhraseSpec subject = nlgFactory.createNounPhrase("wir");`
+`VPPhraseSpec verb = nlgFactory.createVerbPhrase("expandieren");`
+`subject.addFrontModifier("heute");`
+`sentence.setSubject(subject);`
+`sentence.setVerb(verb);`
+`String output = realiser.realiseSentence(sentence);`
