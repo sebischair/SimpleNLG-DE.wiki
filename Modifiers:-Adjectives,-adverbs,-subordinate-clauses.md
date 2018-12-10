@@ -1,7 +1,7 @@
 SimpleNLG German, just like SimpleNLG English, distinguishes between three types of modifiers: front modifiers (which go at the beginning of a phrase), pre-modifiers (which go immediately before the main noun or verb in a phrase), and post-modifiers (which go at the end of a phrase). You can directly specify where a modifier goes by using `addFrontModifier()`, `addPremodifier()`, or `addPostmodifier()`. If you use the more general `addModifier()`, then SimpleNLG will decide where to place your modifier. Modifiers can be specified for all types of phrases.
 
 
-You can add adjectives and adverbs as modifiers, but also other clause components which should be added as static text, like `Auf regionaler Ebene`. (You could also add `Auf regionaler Ebene` as prepositional phrase instead of static text, then, the adjective would be conjugated etc.)
+You can add adjectives and adverbs as modifiers, but also other clause components which should be added as static text, like `"Auf regionaler Ebene"`. (You could also add `"Auf regionaler Ebene"` as prepositional phrase instead of static text, then, the adjective would be conjugated etc.)
 
 
 If you add or set a preModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
