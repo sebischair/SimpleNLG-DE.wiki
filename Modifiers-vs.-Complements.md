@@ -10,11 +10,13 @@ Instead of leaving the sentence order as it is (what would be grammatically wron
 `Heute wir expandieren.`
 
 Full example:
-    SPhraseSpec sentence = nlgFactory.createClause();
-    NPPhraseSpec subject = nlgFactory.createNounPhrase("wir");
+```
+SPhraseSpec sentence = nlgFactory.createClause();
+NPPhraseSpec subject = nlgFactory.createNounPhrase("wir");
 VPPhraseSpec verb = nlgFactory.createVerbPhrase("expandieren");
 sentence.setFrontModifier("heute");
 sentence.setSubject(subject);
 sentence.setVerb(verb);
 String output = realiser.realiseSentence(sentence);
 System.out.println(output);
+```
