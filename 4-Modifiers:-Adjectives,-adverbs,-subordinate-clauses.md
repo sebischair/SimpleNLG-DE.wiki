@@ -3,7 +3,7 @@ SimpleNLG German, just like SimpleNLG English, distinguishes between three types
 
 You can add adjectives and adverbs as modifiers, but also other clause components which should be added as static text, like `"Auf regionaler Ebene"`. (You could also add `"Auf regionaler Ebene"` as prepositional phrase instead of static text, then, the adjective would be conjugated etc.)
 
-Prepositions should be added as a complement to the noun and not as a modifier (see Issue #90 why - to be solved)
+_**Prepositions should be added as a complement to the noun and not as a modifier (see Issue #90 why - to be solved)**_
 
 If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
 
