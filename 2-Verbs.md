@@ -13,7 +13,10 @@ You can either apply `setFeature(Feature.PASSIVE, true);` to the whole sentence 
     	NPPhraseSpec subject = nlgFactory.createNounPhrase("das fahrrad");
     	sentence.setSubject(subject);
     	VPPhraseSpec verb = nlgFactory.createVerbPhrase("abschließen");
-    	verb.setFeature(Feature.PASSIVE, true);
+    	**_verb_.setFeature(Feature.PASSIVE, true);**
     	sentence.setVerb(verb);
     	String output = realiser.realiseSentence(sentence);
-        "Das Fahrrad ist abgeschlossen."
+
+Results in: "Das Fahrrad ist abgeschlossen."
+
+But,
