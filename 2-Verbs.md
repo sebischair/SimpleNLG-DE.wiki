@@ -13,7 +13,7 @@ You can either apply `setFeature(Feature.PASSIVE, true);` to the whole sentence 
     	NPPhraseSpec subject = nlgFactory.createNounPhrase("das fahrrad");
     	sentence.setSubject(subject);
     	VPPhraseSpec verb = nlgFactory.createVerbPhrase("abschließen");
-    	**_verb_.setFeature(Feature.PASSIVE, true);**
+    	verb.setFeature(Feature.PASSIVE, true);
     	sentence.setVerb(verb);
     	String output = realiser.realiseSentence(sentence);
 
