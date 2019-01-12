@@ -1,1 +1,7 @@
-Different to SimpleNLG English, a complement in SimpleNLG German does not come after the verb always. Only for non-separatable verbs, SimpleNLG German will place the complement after the verb and if you've specified an object, place it after both the verb and the object. For separable verbs, SimpleNLG German will place the complement between the separable parts of the verb and after the verb's modifiers. (e.g. "Bob **schließt** das Fahrrad **ab**.")
+As far as SimpleNLG is concerned, a complement is anything that comes after the verb. When you label something as a complement and hand it to simplenlg to be realized, SimpleNLG will place it, no matter what it is, after the verb. If you've specified an object, it will place it after both the verb and the object.
+
+Examples of complements are italicized in the sentences below:
+
+    Mary is happy.
+    Mary wrote the letter quickly.
+    Mary just realized that her holidays are over.
