@@ -1,1 +1,1 @@
-Analogously to SimpleNLG English, a complement in SimpleNLG German is anything that comes after the verb. When you label something as a complement and hand it to simplenlg to be realized, SimpleNLG will place it after the verb.
+Analogously to SimpleNLG English, a complement in SimpleNLG German is anything that comes after the verb. When you label something as a complement and hand it to simplenlg to be realized, SimpleNLG will place it after the verb. If you've specified an object, it will place it after both the verb and the object.
