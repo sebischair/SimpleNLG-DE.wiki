@@ -12,17 +12,5 @@ If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word or
 
 This is not the case if you set a preModifier, which will leave the word order as it is.
 
-Full example:
-```
-SPhraseSpec sentence = nlgFactory.createClause();
-NPPhraseSpec subject = nlgFactory.createNounPhrase("wir");
-VPPhraseSpec verb = nlgFactory.createVerbPhrase("expandieren");
-sentence.setFrontModifier("heute");
-sentence.setSubject(subject);
-sentence.setVerb(verb);
-String output = realiser.realiseSentence(sentence);
-System.out.println(output);
-```
-
 If you add an adjective to a noun via add/setPreModifier, the adjective will be placed before the noun, and between the article and noun, if specified:
 `Der große Hund läuft.`
