@@ -2,6 +2,8 @@ As far as SimpleNLG is concerned, a complement is anything that comes after the 
 
 Examples of complements are italicized in the sentences below:
 
-    Mary is happy.
-    Mary wrote the letter quickly.
-    Mary just realized that her holidays are over.
+1. Mary ist _glücklich_.
+2. Mary ist größer _als Tom_.
+3. Mary läuft _in den Park_.
+
+
