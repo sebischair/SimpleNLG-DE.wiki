@@ -6,13 +6,8 @@ If you add a modifier to a verb and the verb is separable (e.g. "abschließen" -
 
 You can add adjectives and adverbs as modifiers, but also other clause components which should be added as static text, like `"Auf regionaler Ebene"`. (You could also add `"Auf regionaler Ebene"` as prepositional phrase instead of static text, then, the adjective would be conjugated etc.)
 
-_**Prepositions should be added as a complement to the noun and not as a modifier (see Issue #90 why - to be solved)**_
-
 If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word order will change and the verb will be placed after the modifier. The resulting output would be:
 
 `Heute expandieren wir.`
 
 This is not the case if you set a preModifier, which will leave the word order as it is.
-
-If you add an adjective to a noun via add/setPreModifier, the adjective will be placed before the noun, and between the article and noun, if specified:
-`Der große Hund läuft.`
