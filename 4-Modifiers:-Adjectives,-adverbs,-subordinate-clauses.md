@@ -1,6 +1,12 @@
 SimpleNLG German, just like SimpleNLG English, distinguishes between three types of modifiers: front modifiers (which go at the beginning of a phrase), pre-modifiers (which go immediately before the main noun or verb in a phrase), and post-modifiers (which go at the end of a phrase). 
 Additionally to the English version, in SimpleNLG German you have a fourth type of modifier, which is simply called "modifier". When added, it always goes between the specifier and it's noun, as needed for example in "Der große Hund" ("große would be the modifier").
-You can directly specify where a modifier goes by using `addFrontModifier()`, `addPremodifier()`, `addPostmodifier()` or `addModifier()`. Modifiers can be specified for all types of phrases.
+You can directly specify where a modifier goes by using:
+* `addFrontModifier()`,
+* `addPremodifier()`,
+* `addPostmodifier()` or
+* `addModifier()`.
+
+Modifiers can be specified for all types of phrases.
 
 If you add a modifier to a verb and the verb is separable (e.g. "abschließen" -> "schließt ab"), the modifier will be added in between the separable verb parts (e.g. "schließt schnell ab"). If you want to make sure that the text you want to add will be placed directly after the verb, even if the verb is separable, you should consider adding the text as a [Complement](https://github.com/krlx/simpleNLGgerman/wiki/5-Complements) instead.
 
