@@ -17,3 +17,6 @@ If you add or set a frontModifier to a whole sentence (SPhraseSpec), the word or
 `Heute expandieren wir.`
 
 This is not the case if you set a preModifier, which will leave the word order as it is.
+
+### Adverbs
+If you add a preModifier to an Adjective, SimpleNLG German will assume that adverbial usage is meant. For example, instead of making `das relative hohe Haus`, it will then put `das relativ hohe Haus`.
