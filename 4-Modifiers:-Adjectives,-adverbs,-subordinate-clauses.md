@@ -20,3 +20,6 @@ This is not the case if you set a preModifier, which will leave the word order a
 
 ### Adverbs
 If you add a preModifier to an Adjective, SimpleNLG German will assume that adverbial usage is meant. For example, instead of making `das relative hohe Haus`, it will then put `das relativ hohe Haus`.
+
+Adverb as Complement, as PostModifier wrongly positioned?
+Daß Perot leitet können ein Unternehmen erfolgreich davon sind selbst seine Kritiker überzeugt. (selbst = Adverb)
