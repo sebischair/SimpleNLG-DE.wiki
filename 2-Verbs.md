@@ -6,6 +6,8 @@ To realise a sentence with Stative Passive (Zustandspassiv), e.g. "Das Fahrrad i
 
 You can either apply `setFeature(Feature.PASSIVE, true);` to the whole sentence or to the VerbPhrase only, which will result in different word order:
 
+Passive is available in present and preterite tense.
+
 ### Reflexive Verbs
 If you want a verb to be reflexive, add the reflexive pronoun before the verb in the VerbPhrase:
 	`VPPhraseSpec verb = nlgFactory.createVerbPhrase("sich entwickeln");`
