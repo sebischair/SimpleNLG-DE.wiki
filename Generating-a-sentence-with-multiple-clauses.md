@@ -22,9 +22,9 @@ If you do not supply a conjunction using the method `setConjunction`, the conjun
 
 ## Subordinate clauses 
 
-Subordinate clauses can be added to the main clause using the addComplement method, where the kind of complementiser (“because”, “while”, etc.) to be used is set using the `setFeature` method.
+Subordinate clauses can be added to the main clause using the addComplement method, where the kind of complementiser ("da", "weil", "und" etc.) to be used is set using the `setFeature` method.
 
-        SPhraseSpec p = nlgFactory.createClause("I", "be", "happy");
+        SPhraseSpec p = nlgFactory.createClause("Ich", "be", "happy");
         SPhraseSpec q = nlgFactory.createClause("I", "eat", "fish");
         
         q.setFeature(Feature.COMPLEMENTISER, "because");
@@ -36,3 +36,5 @@ Subordinate clauses can be added to the main clause using the addComplement meth
 The output is:
 
         I am happy because I ate fish.
+
+
