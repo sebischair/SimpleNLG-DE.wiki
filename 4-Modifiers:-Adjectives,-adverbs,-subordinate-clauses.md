@@ -9,6 +9,7 @@ You can directly specify where a modifier goes by using:
 Modifiers can be specified for all types of phrases.
 
 If you add a modifier to a verb and the verb is separable (e.g. "abschließen" -> "schließt ab"), the modifier will be added in between the separable verb parts (e.g. "schließt schnell ab"). If you want to make sure that the text you want to add will be placed directly after the verb, even if the verb is separable, you should consider adding the text as a [Complement](https://github.com/krlx/simpleNLGgerman/wiki/5-Complements) instead.
+Also, whereas Complements will be added directly after a verb, postModifiers will, if necessay, added after the verb and subject, e.g. in "Morgen laufen wir schnell nach Hause" ("schnell" would be postModifier), but "Es bleibt nur die Frage" ("nur" would be a Complement to the Verb). 
 
 You can add adjectives and adverbs as modifiers, but also other clause components which should be added as static text, like `"Auf regionaler Ebene"`. (You could also add `"Auf regionaler Ebene"` as prepositional phrase instead of static text, then, the adjective would be conjugated etc.)
 
