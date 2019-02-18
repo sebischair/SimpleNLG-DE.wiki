@@ -11,3 +11,7 @@ Passive is available in present and preterite tense.
 ### Reflexive Verbs
 If you want a verb to be reflexive, add the reflexive pronoun before the verb in the VerbPhrase:
 	`VPPhraseSpec verb = nlgFactory.createVerbPhrase("sich entwickeln");`
+
+
+### Modal Verbs
+Add second verb as postModifier, e.g. "sollen" as verb, "kommen" as postModifier
