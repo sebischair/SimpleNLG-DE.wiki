@@ -24,3 +24,6 @@ If you add a preModifier to an Adjective, SimpleNLG German will assume that adve
 
 Adverb as Complement, as PostModifier wrongly positioned?
 Daß Perot leitet können ein Unternehmen erfolgreich davon sind selbst seine Kritiker überzeugt. (selbst = Adverb)
+
+
+### Predicative vs. attributive usage of adjectives
