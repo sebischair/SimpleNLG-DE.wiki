@@ -28,3 +28,4 @@ Daß Perot leitet können ein Unternehmen erfolgreich davon sind selbst seine Kr
 
 ### Predicative vs. attributive usage of adjectives
 If you set an adjective as a modifier to a noun, attributive usage will be assumed and the adjective will be inflected. If you add an adjective as a postModifier to a verb, SimpleNLG will assume adverbial usage and not inflect the adjective. Example: "Das große Haus" (modifier to noun) vs. "Das Haus ist groß." (postModifier to verb).
+If you need predicative usage with a noun (e.g. "Er liegt gut im Rennen"), set "gut" as a preModifier to the noun instead of as a modifier.
