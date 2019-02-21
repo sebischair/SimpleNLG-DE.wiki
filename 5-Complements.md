@@ -6,4 +6,6 @@ Examples of complements are italicized in the sentences below:
 2. Mary ist größer _als Tom_.
 3. Mary läuft _in den Park_.
 
+If you add a PostModifier and a Complement to a verb, the Complement will be placed after the PostModifier.
+
 
