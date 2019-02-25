@@ -14,4 +14,4 @@ If you want a verb to be reflexive, add the reflexive pronoun before the verb in
 
 
 ### Modal Verbs
-Add second verb as postModifier, e.g. "sollen" as verb, "kommen" as postModifier
+Add second verb as postModifier, e.g. "sollen" as verb, "kommen" as postModifier. Modal verbs are currently only available in present tense.
