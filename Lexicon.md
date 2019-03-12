@@ -1,6 +1,6 @@
 SimpleNLG German contains a large default lexicon parsed from the German Wiktionary, which contains around 100.000 German verbs, nouns, adjectives and adverbs, including irregular inflected forms.
 
-### Adding your own lexicon
+## Adding your own lexicon
 If you want, you can additionally add your own lexicon containing domain-specific terms. You can add it to SimpleNLG in the following way:
 
         Lexicon lexicon;
@@ -16,14 +16,14 @@ If you want, you can additionally add your own lexicon containing domain-specifi
         nlgFactory = new NLGFactory(lexicon);
         realiser = new Realiser(lexicon);
 
-### Lexicon structure
+## Lexicon structure
 Below, you can see how SimpleNLG's default lexicon is structured. If you want to add a lexicon with your own words, please use the same XML-tags for your lexicon to work properly. You do not have to specify all tags given in the example, just if you add them, name them consistent to the default lexicon.
 
         <?xml version='1.0' encoding='UTF-8'?>
         <lexicon>
           <word>
             <base>Besitz</base>
-            <id>2</id>
+            <id>1</id>
             <category>noun</category>
             <plural>Besitze</plural>
             <genus>m</genus>
@@ -36,7 +36,7 @@ Below, you can see how SimpleNLG's default lexicon is structured. If you want to
           </word>
           <word>
             <base>widerspiegeln</base>
-            <id>6</id>
+            <id>3</id>
             <regular>True</regular>
             <separable>True</separable>
             <reflexive>True</reflexive>
@@ -50,11 +50,17 @@ Below, you can see how SimpleNLG's default lexicon is structured. If you want to
           </word>
           </word>
               <base>ausgeprägt</base>
-              <id>14</id>
+              <id>3</id>
               <category>adjective</category>
               <comp>ausgeprägter</comp>
               <sup>ausgeprägtesten</sup>
             </word>
           </lexicon>
 
+## Lexicon values
+The leixon can contain the following fields. Every word, no matter which category, contains the fields _base_ (the word's base form), _id_ (a unique ID), and _category_ (noun, verb, adjective, or Adverb).
+Additionally, for the different word types, different further values which can be added, but don't have to be added.
 
+### Nouns
+### Verbs
+### Adjectives & Adverbs
