@@ -37,6 +37,7 @@ Below, you can see how SimpleNLG's default lexicon is structured. If you want to
           <word>
             <base>widerspiegeln</base>
             <id>3</id>
+            <category>verb</category>
             <regular>True</regular>
             <separable>True</separable>
             <reflexive>True</reflexive>
@@ -46,7 +47,6 @@ Below, you can see how SimpleNLG's default lexicon is structured. If you want to
             <firstPerPres>spiegele wider</firstPerPres>
             <secPerPres>spiegelst wider</secPerPres>
             <thirdPerPres>spiegelt wider</thirdPerPres>
-            <category>verb</category>
           </word>
           </word>
               <base>ausgeprägt</base>
@@ -70,5 +70,18 @@ Additionally, for the different word types, different further values which can b
 * dative_pl: The noun in dative plural
 * akkusative_sin: The noun in accusative singular
 * akkusative_pl: The noun in accusative plural
+
 ### Verbs
+* regular: Is the verb regular? (_True_ or _False_)
+* separable: Is the verb separable? (_True_ or _False_)
+* reflexive: Is the verb reflexive? (_True_ or _False_)
+* part1: If the verb is separable, add the separable prefix here
+* preterite: Verb in preterite in 1st person ("I")
+* participle2: Verb in participle II
+* firstPerPres: Verb in present, 1st person ("I")
+* secPerPres: Verb in present, 2nd person ("you")
+* thirdPerPres: Verb in present, 3rd person ("he/she/it")
+
 ### Adjectives & Adverbs
+* comp: Comparative form
+* sup: Superlative form
