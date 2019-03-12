@@ -15,3 +15,44 @@ If you want, you can additionally add your own lexicon containing domain-specifi
         realiser = new Realiser(lexicon);
 
 Below, you can see how SimpleNLG's default lexicon is structured. If you want to add a lexicon with your own words, please use the same XML-tags for your lexicon to work properly. You do not have to specify all tags given in the example, just if you add them, name them consistent to the default lexicon.
+
+<?xml version='1.0' encoding='UTF-8'?>
+<lexicon>
+  <word>
+  <word>
+    <base>Besitz</base>
+    <id>1</id>
+    <category>noun</category>
+    <plural>Besitze</plural>
+    <genus>m</genus>
+    <genitive_sin>Besitzes</genitive_sin>
+    <genitive_pl>Besitze</genitive_pl>
+    <dative_sin>Besitz</dative_sin>
+    <dative_pl>Besitzen</dative_pl>
+    <akkusative_sin>Besitz</akkusative_sin>
+    <akkusative_pl>Besitze</akkusative_pl>
+  </word>
+  <word>
+    <base>widerspiegeln</base>
+    <id>6</id>
+    <regular>True</regular>
+    <separable>True</separable>
+    <reflexive>True</reflexive>
+    <part1>wider</part1>
+    <preterite>spiegelte wider</preterite>
+    <participle2>widergespiegelt</participle2>
+    <firstPerPres>spiegele wider</firstPerPres>
+    <secPerPres>spiegelst wider</secPerPres>
+    <thirdPerPres>spiegelt wider</thirdPerPres>
+    <category>verb</category>
+  </word>
+   <word>
+    <base>ausgeprägt</base>
+    <id>14</id>
+    <category>adjective</category>
+    <comp>ausgeprägter</comp>
+    <sup>ausgeprägtesten</sup>
+  </word>
+</lexicon>
+
+
