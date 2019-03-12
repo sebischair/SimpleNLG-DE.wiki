@@ -64,5 +64,11 @@ Additionally, for the different word types, different further values which can b
 ### Nouns
 * plural: The noun's plural form in Nominative
 * genus: The noun's gender (_m_ for masculine, _f_ for feminine, _n_ for neuter)
+* genitive_sin: The noun in genitive singular
+* genitive_pl: The noun in genitive plural
+* dative_sin: The noun in dative singular
+* dative_pl: The noun in dative plural
+* akkusative_sin: The noun in accusative singular
+* akkusative_pl: The noun in accusative plural
 ### Verbs
 ### Adjectives & Adverbs
