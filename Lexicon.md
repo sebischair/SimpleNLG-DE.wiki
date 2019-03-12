@@ -5,7 +5,7 @@ If you want, you can additionally add your own lexicon containing domain-specifi
         private NLGFactory nlgFactory;
         private Realiser realiser;
 
-    	Lexicon lexicon1 = Lexicon.getDefaultLexicon();
+        Lexicon lexicon1 = Lexicon.getDefaultLexicon();
         Lexicon lexicon2 = new XMLLexicon("./src/main/java/simplenlgger/lexicon/additional_lexicon.xml");
         
         this.lexicon = new MultipleLexicon(lexicon1, lexicon2);
