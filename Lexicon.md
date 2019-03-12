@@ -58,9 +58,11 @@ Below, you can see how SimpleNLG's default lexicon is structured. If you want to
           </lexicon>
 
 ## Lexicon values
-The leixon can contain the following fields. Every word, no matter which category, contains the fields _base_ (the word's base form), _id_ (a unique ID), and _category_ (noun, verb, adjective, or Adverb).
+The leixon can contain the following fields. Every word, no matter which category, contains the fields _base_ (the word's base form), _id_ (a unique ID), and _category_ (noun, verb, adjective, or adverb).
 Additionally, for the different word types, different further values which can be added, but don't have to be added.
 
 ### Nouns
+* plural: The noun's plural form in Nominative
+* genus: The noun's gender (_m_ for masculine, _f_ for feminine, _n_ for neuter)
 ### Verbs
 ### Adjectives & Adverbs
