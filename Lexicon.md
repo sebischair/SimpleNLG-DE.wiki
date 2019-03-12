@@ -1,1 +1,1 @@
-from Wiktionary
+SimpleNLG German contains a large lexicon parsed from the German Wiktionary. If you want, you can additionally add your own lexicon containing domain-specific terms.
