@@ -81,6 +81,7 @@ Additionally, for the different word types, different further values which can b
 * firstPerPres: Verb in present, 1st person ("I")
 * secPerPres: Verb in present, 2nd person ("you")
 * thirdPerPres: Verb in present, 3rd person ("he/she/it")
+
 Verbs completely irregular, like "sein" ("to be"), contain additionally:
 * plFirstThirdPerPres: Verb in present, 1st & 3rd person plural
 * plSecPerPres: Verb in present, 3nd person plural
