@@ -82,6 +82,6 @@ Additionally, for the different word types, different further values which can b
 * secPerPres: Verb in present, 2nd person ("you")
 * thirdPerPres: Verb in present, 3rd person ("he/she/it")
 
-### Adjectives & Adverbs
+### Adjectives
 * comp: Comparative form
 * sup: Superlative form
