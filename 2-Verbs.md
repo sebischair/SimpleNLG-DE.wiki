@@ -21,5 +21,6 @@ A verb can be both separable and not separable for the same sentence, depending 
 
 ### Verbs in infinitive
 If you want to use verbs in infinitive with "zu" ("to") before, e.g. in "Er versucht es zu schaffen" ("He tries to manage it"), indicate this as follows:
+
 	VPPhraseSpec verb = nlgFactory.createVerbPhrase("suchen");
 	verb.addPreModifier("zu");
