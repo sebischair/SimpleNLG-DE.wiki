@@ -37,4 +37,5 @@ The output is:
 
         I am happy because I ate fish.
 
+By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während" ("while"). If "und" ("and) is set as complementiser, the comma is removed.
 
