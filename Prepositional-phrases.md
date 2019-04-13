@@ -8,5 +8,8 @@ NPPhraseSpec place = nlgFactory.createNounPhrase("der park");
 PPPhraseSpec pp = nlgFactory.createPrepositionPhrase();
 pp.addComplement(place);
 pp.setPreposition("in");
+pp.setFeature(InternalFeature.CASE, DiscourseFunction.INDIRECT_OBJECT);
+
 sentence.addComplement(pp);
 ```
+This would output "in dem Park". Please note in order to receive "dem Park", and not "der Park", the corresponding grammatical case must be set to the prepositional phrase, as explained in [06 – Setting the grammatical case](https://github.com/krlx/simpleNLGgerman/wiki/06-%E2%80%93-Setting-the-grammatical-case).
