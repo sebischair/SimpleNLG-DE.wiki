@@ -39,7 +39,7 @@ Let's first create a placeholder for our new sentence, to which we will later ad
 ```
 SPhraseSpec sentence = nlgFactory.createClause();
 ```
-Second, we need to tell SimpleNLG what we
+Second, we need to tell SimpleNLG what we want to have as subject, verb, and optional, object(s) in our sentence.
 ```
 NPPhraseSpec subject = nlgFactory.createNounPhrase("der hund");
 VPPhraseSpec verb = nlgFactory.createVerbPhrase("jagen");
@@ -47,8 +47,9 @@ NPPhraseSpec object = nlgFactory.createNounPhrase("George");
 
 sentence.setSubject(subject);
 sentence.setVerb(verb);
-sentence.setObject("das auto");
+sentence.setObject(object);
 
 String output = realiser.realiseSentence(sentence);
 System.out.println(output);
 ```
+SimpleNLG German will output "Der Hund jagt George.", with the verb inflected and the words correctly ordered. This is obviously a very simple sentence. For building more complex sentences, i.e. with adjectives or subordinate clauses added, please refer to the corresponding chapter in this tutorial.
