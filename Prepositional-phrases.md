@@ -4,8 +4,7 @@ sentence.addComplement("in dem Park");
 ```
 Or, the elements of the phrase can be specified separately, and then the prepositional phrase added as a complement to the sentence:
 ```
-NPPhraseSpec place = nlgFactory.createNounPhrase("park");
-place.setDeterminer("der");
+NPPhraseSpec place = nlgFactory.createNounPhrase("der park");
 PPPhraseSpec pp = nlgFactory.createPrepositionPhrase();
 pp.addComplement(place);
 pp.setPreposition("in");
