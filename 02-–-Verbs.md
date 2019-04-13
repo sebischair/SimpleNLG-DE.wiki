@@ -1,3 +1,5 @@
+The following modifications can be applied to change the form of a verb.
+
 ### Tenses
 See the chapter [Setting the tense](https://github.com/krlx/simpleNLGgerman/wiki/7-Setting-the-tense) of this Wiki on how to change the tense of your verb/sentence.
 
