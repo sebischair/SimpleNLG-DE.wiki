@@ -1,5 +1,5 @@
 ## Introduction
-[SimpleNLG](https://github.com/simplenlg)is a simple Java API designed to facilitate the generation of Natural Language. It was originally developed at the University of Aberdeen's Department of Computing Science. This is an adaption of the English SimpleNLG to German.
+[SimpleNLG](https://github.com/simplenlg) is a simple Java API designed to facilitate the generation of Natural Language. It was originally developed at the University of Aberdeen's Department of Computing Science. This is an adaption of the English SimpleNLG to German.
 
 According to the original, [English library](https://github.com/simplenlg/simplenlg/wiki/Section-I-%E2%80%93-What-is-SimpleNLG), SimpleNLG can be explained as follows:
 
