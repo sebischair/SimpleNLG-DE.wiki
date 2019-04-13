@@ -1,5 +1,5 @@
 ### Tenses
-See the chapter [Tenses](https://github.com/krlx/simpleNLGgerman/wiki/7-Setting-the-tense) of this Wiki on how to change the tense of your verb/sentence.
+See the chapter [Setting the tense](https://github.com/krlx/simpleNLGgerman/wiki/7-Setting-the-tense) of this Wiki on how to change the tense of your verb/sentence.
 
 ### Passive
 To realise a sentence with Stative Passive (Zustandspassiv), e.g. "Das Fahrrad ist abgeschlossen.", set     	`verb.setFeature(Feature.PASSIVE, true);`. To realise a sentence with Agentive Passive (Vorgangspassiv, e.g. "Das Fahrrad wird abgeschlossen.", set additionally `verb.setFeature(Feature.PROGRESSIVE, true);`.
