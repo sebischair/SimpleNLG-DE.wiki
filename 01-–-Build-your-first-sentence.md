@@ -52,4 +52,4 @@ sentence.setObject(object);
 String output = realiser.realiseSentence(sentence);
 System.out.println(output);
 ```
-SimpleNLG German will output "Der Hund jagt George.", with the verb inflected and the words correctly ordered. This is obviously a very simple sentence. For building more complex sentences, i.e. with adjectives or subordinate clauses added, please refer to the corresponding chapter in this tutorial.
+SimpleNLG German will output "Der Hund jagt George.", with the verb inflected and the words correctly ordered. This is obviously a very simple sentence. For building more complex sentences, i.e. with adjectives or subordinate clauses added, in a different tense or voice, please refer to the corresponding chapter in this tutorial.
