@@ -1,11 +1,11 @@
 SimpleNLG German lets you build sentences in the most similar way to [SimpleNLG English](https://github.com/simplenlg/simplenlg/wiki/Section-III-–-Getting-started) that was possible. However, German grammar is different to English grammar and sometimes more complex. Therefore, sometimes additional user input is possible and required for certain sentence forms. This is also explained throughout this tutorial.
 
-This section will explain the simplest way of creating your first sentence. 
+This section will explain the simplest way of creating your first sentences. 
 
 ### Setup
 First, you need to create a Java program which can call SimpleNLG's methods. To do so, add the SimpleNLG .jar file to the classpath of your new Java project. Create a new Java class containing a main method.
 
-In this class, add the following import statements and create the most important modules needed for using SimpleNLG:
+In this class, add the following import statements and create the most important modules needed for using SimpleNLG. These modules only have to be created once at the beginning.
 ```
 import main.java.simplenlgger.framework.*;
 import main.java.simplenlgger.lexicon.Lexicon;
@@ -24,3 +24,31 @@ public class MyClass {
 Now, the setup is done and we can proceed with building the first sentence.
 
 ### Create a sentence
+SimpleNLG offers several ways of building sentences. The simplest one consists of so called "canned text", meaning the string should be just realised as it is. An example for a canned text can be seen below. The only thing SimpleNLG would do here is to capitalise the 1st character and to terminate the sentence with a period.
+
+```
+NLGElement sentence = nlgFactory.createSentence("der Hund ist glücklich");
+String output = realiser.realiseSentence(sentence);
+System.out.println(output);
+
+```
+
+This is not the way SimpleNLG adds much value, of course, as most work is left to you, for instance inflecting the verb correctly or ordering the words. In the following, you will learn how to leave as much as possible effort to SimpleNLG.
+
+Let's first create a placeholder for our new sentence, to which we will later add values:
+```
+SPhraseSpec sentence = nlgFactory.createClause();
+```
+Second, we need to tell SimpleNLG what we
+```
+NPPhraseSpec subject = nlgFactory.createNounPhrase("der hund");
+VPPhraseSpec verb = nlgFactory.createVerbPhrase("jagen");
+NPPhraseSpec object = nlgFactory.createNounPhrase("George");
+
+sentence.setSubject(subject);
+sentence.setVerb(verb);
+sentence.setObject("das auto");
+
+String output = realiser.realiseSentence(sentence);
+System.out.println(output);
+```
