@@ -41,4 +41,4 @@ For those familiar with the terminology of natural language generation (NLG), Si
 [1] Agreement describes how a word’s form sometimes depends on other words that appear with it in a sentence. For example you don’t say "I is" in English, because "is" cannot be used when the subject is "I". The word "is" is said not to agree with the word "I". The correct form is "I am", even though the verb still has the same function and basic meaning."
 
 ## Tutorial table of contents
-* [1 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/1-Build-your-first-sentence)
+* [1 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/01-%E2%80%93-Build-your-first-sentence)
