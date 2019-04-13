@@ -43,7 +43,7 @@ Second, we need to tell SimpleNLG what we want to have as subject, verb, and opt
 ```
 NPPhraseSpec subject = nlgFactory.createNounPhrase("der hund");
 VPPhraseSpec verb = nlgFactory.createVerbPhrase("jagen");
-NPPhraseSpec object = nlgFactory.createNounPhrase("George");
+NPPhraseSpec object = nlgFactory.createNounPhrase("george");
 
 sentence.setSubject(subject);
 sentence.setVerb(verb);
