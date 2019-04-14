@@ -42,3 +42,7 @@ For those familiar with the terminology of natural language generation (NLG), Si
 
 ## Tutorial table of contents
 * [1 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/01-%E2%80%93-Build-your-first-sentence)
+* []()
+* []()
+* []()
+* []()
