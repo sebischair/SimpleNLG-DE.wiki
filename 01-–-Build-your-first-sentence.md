@@ -23,7 +23,7 @@ public class MyClass {
 ```
 Now, the setup is done and we can proceed with building the first sentence.
 
-### Create a sentence
+### Create a simple sentence
 SimpleNLG offers several ways of building sentences. The simplest one consists of so called "canned text", meaning the string should be just realised as it is. An example for a canned text can be seen below. The only thing SimpleNLG would do here is to capitalise the 1st character and to terminate the sentence with a period.
 
 ```
@@ -34,6 +34,8 @@ System.out.println(output);
 ```
 
 This is not the way SimpleNLG adds much value, of course, as most work is left to you, for instance inflecting the verb correctly or ordering the words. In the following, you will learn how to leave as much as possible effort to SimpleNLG.
+
+### Create a more complex sentence
 
 Let's first create a placeholder for our new sentence, to which we will later add values:
 ```
