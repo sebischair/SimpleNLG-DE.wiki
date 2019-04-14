@@ -1,6 +1,4 @@
-SimpleNLG German lets you build sentences in a way most similar as possible to [SimpleNLG English](https://github.com/simplenlg/simplenlg/wiki/Section-III-–-Getting-started). However, German grammar is different to English grammar and sometimes more complex. Therefore, sometimes additional user input is possible and required for certain sentence forms. This is also explained throughout this tutorial.
-
-This section will explain the simplest way of creating your first sentences. 
+SimpleNLG German lets you build sentences in a way most similar as possible to [SimpleNLG English](https://github.com/simplenlg/simplenlg/wiki/Section-III-–-Getting-started). However, German grammar is different to English grammar and sometimes more complex. Therefore, in some cases additional user input is possible and required for certain sentence forms. This is also explained throughout this tutorial.
 
 ### Setup
 First, you need to create a Java program which can call SimpleNLG's methods. To do so, add the SimpleNLG .jar file to the classpath of your new Java project. Create a new Java class containing a main method.
