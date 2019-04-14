@@ -24,7 +24,7 @@ If you want to use another conjunction than "und", for instance "oder", you can 
 
 ## Subordinate clauses 
 
-Subordinate clauses can be added to the main clause using the addComplement method, where the kind of complementiser ("da", "weil", "und" etc.) to be used is set using the `setFeature` method.
+In order to add a subordinate clause to a main clause, simply add the subordinate clause as a complement. By default, a clause set as a complement to another clause is added with a preceding comma. Optional, you can specify a complementiser, such as "während" in the following example:
 
         SPhraseSpec p = nlgFactory.createClause("die Sonne", "schneinen");
         SPhraseSpec q = nlgFactory.createClause("es", "regnen");
@@ -34,11 +34,12 @@ Subordinate clauses can be added to the main clause using the addComplement meth
                 
         String output = realiser.realiseSentence(p);
         System.out.println(output);
+
 The output is:
 
         Die Sonne schneint, während es regnet.
 
-By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während". If "und" is set as complementiser, the comma is removed:
+ If "und" is set as complementiser, no comma is added:
 
         SPhraseSpec p = nlgFactory.createClause("die Hund", "bellen");
         SPhraseSpec q = nlgFactory.createClause("die Katze", "miauen");
@@ -52,11 +53,3 @@ By default, a clause set as a complement to another clause is added with a prece
 The output here is:
 
         Der Hund bellt und die Katze miaut.
-
-Without
-
-        q.setFeature(Feature.COMPLEMENTISER, "und");
-
-it would be:
-
-        Der Hund bellt, die Katze miaut.
