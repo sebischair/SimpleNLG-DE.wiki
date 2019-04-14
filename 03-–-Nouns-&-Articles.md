@@ -12,7 +12,7 @@ Articles must be specified inside a noun phrase or as a determiner, in order to 
 ### Plural
 For setting a noun to plural, you have 2 options. Either set
 
-`setFeature(NumberAgreement.PLURAL, true)`
+`setFeature(NumberAgreement.PLURAL, true);`
 
 or set
 
