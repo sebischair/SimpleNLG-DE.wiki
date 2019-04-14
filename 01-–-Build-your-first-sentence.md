@@ -1,4 +1,4 @@
-SimpleNLG German lets you build sentences in the most similar way to [SimpleNLG English](https://github.com/simplenlg/simplenlg/wiki/Section-III-–-Getting-started) that was possible. However, German grammar is different to English grammar and sometimes more complex. Therefore, sometimes additional user input is possible and required for certain sentence forms. This is also explained throughout this tutorial.
+SimpleNLG German lets you build sentences in a way most similar as possible to [SimpleNLG English](https://github.com/simplenlg/simplenlg/wiki/Section-III-–-Getting-started) that was possible. However, German grammar is different to English grammar and sometimes more complex. Therefore, sometimes additional user input is possible and required for certain sentence forms. This is also explained throughout this tutorial.
 
 This section will explain the simplest way of creating your first sentences. 
 
