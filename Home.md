@@ -9,9 +9,9 @@ SimpleNLG is distributed as a stand-alone jar file, available under the Download
 
 Because it’s a library, you will need to write your own Java program which makes use of SimpleNLG classes. These classes will allow you to specify the subject of a sentence (‘mein Hund’), the exact verb you want to appear in the sentence (‘jagen’), the object (‘George’), and additional complements (‘im Park’). You can also use SimpleNLG methods to indicate, for example, that you would like the verb to be in the past tense (‘jagte’). If this is already confusing, don't worry -- this tutorial will help you with all of that.
 
-Once you have stipulated what the content of your sentence will be and expressed this information in SimpleNLG terms, SimpleNLG can assemble the parts of your sentence into a grammatical form and output the result. In our example, the resulting output would be "Mein Hund jagte George im Park". Here, SimpleNLG has:
+Once you have stipulated what the content of your sentence will be and expressed this information in SimpleNLG terms, SimpleNLG can assemble the parts of your sentence into a grammatical form and output the result. In our example, the resulting output would be "Mein Hund jagte George im Park.". Here, SimpleNLG has:
 
-1. Organized all the different parts into the correct order for German.
+1. Organized all the different elements into the correct word order for German.
 2. Capitalized the first letter of the sentence.
 3. Made the verb agree with the subject and set it in past tense.
 4. Put all the words together in a grammatical form.
