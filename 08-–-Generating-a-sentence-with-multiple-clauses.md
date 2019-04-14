@@ -18,7 +18,7 @@ Per default, elements of the `CoordinatedPhraseElement` are separated by comma, 
 
         Meine Katze mag Fisch, mein Hund mag Knochen und mein Pferd mag Gras.
 
-If you want to use another conjunction than "und", for instnace "oder", you can specify this with:
+If you want to use another conjunction than "und", for instance "oder", you can specify this with:
 
         c.setConjunction("oder");
 
