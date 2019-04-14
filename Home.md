@@ -13,7 +13,7 @@ Once you have stipulated what the content of your sentence will be and expressed
 
 1. Organized all the different elements into the correct word order for German.
 2. Capitalized the first letter of the sentence.
-3. Made the verb agree with the subject and set it in past tense.
+3. Made the verb agree with the subject, i.e. inflect it according to the grammatical person of the subject, and set it in past tense.
 4. Put all the words together in a grammatical form.
 5. Inserted the appropriate whitespace between the words of the sentence.
 6. Put a period at the end of the sentence.
