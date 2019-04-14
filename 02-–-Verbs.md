@@ -39,3 +39,6 @@ If you want to use verbs in infinitive with "zu" ("to") before, e.g. in "Er vers
 
 	VPPhraseSpec verb = nlgFactory.createVerbPhrase("schaffen");
 	verb.addPreModifier("zu");
+
+### Past participle
+Set `setFeature(Feature.FORM, Form.PAST_PARTICIPLE);` if you explicitly want a verb to be in past participle.
