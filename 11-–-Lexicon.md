@@ -1,7 +1,7 @@
 SimpleNLG German contains a large default lexicon parsed from the German Wiktionary, which contains around 100.000 German verbs, nouns, adjectives and adverbs, including irregular inflected forms.
 
 ## Adding your own lexicon
-If you want, you can additionally add your own lexicon containing domain-specific terms. You can add it to SimpleNLG in the following way:
+If you want, you can additionally add your own lexicon containing domain-specific terms. You can integrate it to SimpleNLG in the following way:
 
         Lexicon lexicon;
         NLGFactory nlgFactory;
