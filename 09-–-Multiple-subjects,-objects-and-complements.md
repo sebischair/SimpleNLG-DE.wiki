@@ -16,3 +16,15 @@ An `SPhraseSpec` can have multiple subjects, objects and complements but not mul
 
         String output = realiser.realiseSentence(sentence);
         System.out.println(output);
+
+SimpleNLG German outputs:
+
+        Mary und der Hund laufen.
+
+Automatically, "und" was added and the verb set to plural.
+
+Analogously, several objects can be added by using a `CoordinatedPhraseElement`. 
+
+The conjunction "und" can be changed, if necessary, for example to "oder" by setting the conjunction to the coordinated phrase:
+
+            c.setFeature(Feature.CONJUNCTION, "or");
