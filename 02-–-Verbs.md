@@ -1,3 +1,12 @@
+### Adding a verb to a sentence
+First, create the verb:
+```
+VPPhraseSpec verb = nlgFactory.createVerbPhrase("jagen");
+```
+Then, add the verb as main verb to the sentence:
+```
+sentence.setVerb(verb);
+```
 The following modifications can be applied to change the form of a verb.
 
 ### Tenses
