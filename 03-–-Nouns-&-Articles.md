@@ -1,5 +1,5 @@
 ### Articles
-Articles must be specified inside a NPPhraseSpec or as a determiner, in order to de inflected correctly. Examples:
+Articles must be specified inside a noun phrase or as a determiner, in order to de inflected correctly. Examples:
 
 `NPPhraseSpec subject1 = nlgFactory.createNounPhrase("das haus");`
 
