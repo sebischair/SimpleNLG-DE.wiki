@@ -1,6 +1,6 @@
 ## Phrases joined by a conjunction 
 
-Like in SimpleNLG English, several options of creating a more complex sentence containing more than one clase exist. You can either create a so-called `CoordinatedPhraseElement`, as below, or simply add one sentence as a complement to another sentence.
+Like in SimpleNLG English, several options of creating a more complex sentence containing more than one clause exist. You can either create a so-called `CoordinatedPhraseElement`, as below, or simply add one sentence as a complement to another sentence.
 
         SPhraseSpec s1 = nlgFactory.createClause("meine Katze", "mögen", "Fisch");
         SPhraseSpec s2 = nlgFactory.createClause("mein Hund", "mögen", "Knochen");
