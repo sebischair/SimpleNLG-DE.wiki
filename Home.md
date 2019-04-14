@@ -42,7 +42,8 @@ For those familiar with the terminology of natural language generation (NLG), Si
 
 ## Tutorial table of contents
 * [1 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/01-%E2%80%93-Build-your-first-sentence)
-* []()
-* []()
+* [02 – Verbs](https://github.com/krlx/simpleNLGgerman/wiki/02-%E2%80%93-Verbs)
+* [03 – Nouns & Articles](https://github.com/krlx/simpleNLGgerman/wiki/03-%E2%80%93-Nouns-&-Articles)
+* [04 – Modifiers: Adjectives, adverbs, etc.](https://github.com/krlx/simpleNLGgerman/wiki/04-%E2%80%93-Modifiers:-Adjectives,-adverbs,-etc.)
 * []()
 * []()
