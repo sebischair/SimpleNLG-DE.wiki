@@ -14,7 +14,7 @@ Like in SimpleNLG English, several options of creating a more complex sentence c
         String output = realiser.realiseSentence(c);
         System.out.println(output);
 
-Per default, elements of the `CoordinatedPhraseElement` are separated by comma, and the last element is separated by "und".
+Per default, elements of the `CoordinatedPhraseElement` are separated by comma, and the last element is separated by "und":
 
         Meine Katze mag Fisch, mein Hund mag Knochen und mein Pferd mag Gras.
 
