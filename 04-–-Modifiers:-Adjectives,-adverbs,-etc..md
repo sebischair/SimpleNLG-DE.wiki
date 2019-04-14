@@ -21,5 +21,5 @@ Change to word order is not applied if you set a pre-modifier.
 If you add a pre-modifier to an adjective, SimpleNLG German will assume that adverbial usage is meant. For example, instead of making `das relative hohe Haus`, it will then put `das relativ hohe Haus`.
 
 ### Predicative vs. attributive usage of adjectives
-If you set an adjective as a modifier to a noun, attributive usage will be assumed and the adjective will be inflected. If you add an adjective as a post-modifier to a verb, SimpleNLG will assume adverbial usage and not inflect the adjective. Example: "Das große Haus" (modifier to noun) vs. "Das Haus ist groß." (postModifier to verb).
+If you set an adjective as a modifier to a noun, attributive usage will be assumed and the adjective will be inflected. If you add an adjective as a post-modifier to a verb, SimpleNLG will assume adverbial usage and not inflect the adjective. Example: "Das große Haus" (modifier to noun) vs. "Das Haus ist groß." (post-modifier to verb).
 If you need predicative usage with a noun (e.g. "Er liegt gut im Rennen"), set "gut" as a pre-modifier to the noun instead of as a modifier.
