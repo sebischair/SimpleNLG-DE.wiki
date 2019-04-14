@@ -34,7 +34,7 @@ As you can see, SimpleNLG will not choose particular words for you: you will nee
 
 * Ensuring grammatical correctness by, among other things, enforcing noun-verb agreement [1].
 * Creating well-formed verb groups (i.e., verb plus auxiliaries) such as "hat gemacht".
-* Allowing the user to define parts of a sentence or phrase and having simplenlg gather those parts together into an appropriate syntactic structure.
+* Allowing the user to define parts of a sentence or phrase and having SimpleNLG gather those parts together into an appropriate syntactic structure.
 
 For those familiar with the terminology of natural language generation (NLG), SimpleNLG is a realiser for a simple grammar.
 
