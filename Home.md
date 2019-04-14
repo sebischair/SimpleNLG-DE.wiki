@@ -50,5 +50,6 @@ For those familiar with the terminology of natural language generation (NLG), Si
 * [07 – Setting the grammatical case](https://github.com/krlx/simpleNLGgerman/wiki/07-%E2%80%93-Setting-the-grammatical-case)
 * [08 – Setting the tense](https://github.com/krlx/simpleNLGgerman/wiki/08-%E2%80%93-Setting-the-tense)
 * [09 – Generating a sentence with multiple clauses](https://github.com/krlx/simpleNLGgerman/wiki/09-%E2%80%93-Generating-a-sentence-with-multiple-clauses)
-* []()
-* []()
+* [10 – Beyond sentences](https://github.com/krlx/simpleNLGgerman/wiki/10-%E2%80%93-Beyond-sentences)
+* [11 – Lexicon](https://github.com/krlx/simpleNLGgerman/wiki/11-%E2%80%93-Lexicon)
+* [12 – Multiple subjects, objects and complements](https://github.com/krlx/simpleNLGgerman/wiki/12-%E2%80%93-Multiple-subjects,-objects-and-complements)
