@@ -18,24 +18,42 @@ The `CoordinatedPhraseElement c` object can then be realised as a sentence:
 
 If you do not supply a conjunction using the method `setConjunction`, the conjunction ‘and’ will automatically be used because it is the default. In this case, the resulting sentence would be:
 
-        My cat likes fish, my dog likes big bones and my horse likes grass.
+        Meine Katze mag Fisch, mein Hund mag Knochen und mein Pferd mag Gras.
 
 ## Subordinate clauses 
 
 Subordinate clauses can be added to the main clause using the addComplement method, where the kind of complementiser ("da", "weil", "und" etc.) to be used is set using the `setFeature` method.
 
-        SPhraseSpec p = nlgFactory.createClause("Ich", "be", "happy");
-        SPhraseSpec q = nlgFactory.createClause("I", "eat", "fish");
+        SPhraseSpec p = nlgFactory.createClause("die Sonne", "schneinen");
+        SPhraseSpec q = nlgFactory.createClause("es", "regnen");
         
-        q.setFeature(Feature.COMPLEMENTISER, "because");
-        q.setFeature(Feature.TENSE, Tense.PAST);
+        q.setFeature(Feature.COMPLEMENTISER, "während");
         p.addComplement(q);
                 
-        String output4 = realiser.realiseSentence(p);  //Realiser created earlier
-        System.out.println(output4);
+        String output = realiser.realiseSentence(p);
+        System.out.println(output);
 The output is:
 
-        I am happy because I ate fish.
+        Die Sonne schneint, während es regnet.
 
-By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während" ("while"). If "und" ("and) is set as complementiser, the comma is removed.
+By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während" ("while"). If "und" ("and) is set as complementiser, the comma is removed. The ourput to:
 
+        SPhraseSpec p = nlgFactory.createClause("die Hund", "bellen");
+        SPhraseSpec q = nlgFactory.createClause("die Katze", "miauen");
+        
+        q.setFeature(Feature.COMPLEMENTISER, "und");
+        p.addComplement(q);
+                
+        String output = realiser.realiseSentence(p);
+        System.out.println(output);
+
+is, for instance:
+        Der Hund bellt und die Katze miaut.
+
+Without
+
+        q.setFeature(Feature.COMPLEMENTISER, "und");
+
+it would be:
+
+        Der Hund bellt, die Katze miaut.
