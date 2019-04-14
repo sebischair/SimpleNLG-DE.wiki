@@ -1,6 +1,6 @@
 ## Phrases joined by a conjunction 
 
-One way of generating a sentence with multiple clauses is to use the SimpleNLG class `CoordinatedPhraseElement`.
+Like in SimpleNLG English, several options of creating a more complex sentence containing more than one clase exist. You can either create a so-called `CoordinatedPhraseElement`, as below, or simply add one sentence as a complement to another sentence.
 
         SPhraseSpec s1 = nlgFactory.createClause("meine Katze", "mögen", "Fisch");
         SPhraseSpec s2 = nlgFactory.createClause("mein Hund", "mögen", "Knochen");
@@ -11,14 +11,16 @@ One way of generating a sentence with multiple clauses is to use the SimpleNLG c
         c.addCoordinate(s2);
         c.addCoordinate(s3);
 
-The `CoordinatedPhraseElement c` object can then be realised as a sentence:
-
         String output = realiser.realiseSentence(c);
         System.out.println(output);
 
-If you do not supply a conjunction using the method `setConjunction`, the conjunction ‘und’ will automatically be used because it is the default. In this case, the resulting sentence would be:
+Per default, elements of the `CoordinatedPhraseElement` are separated by comma, and the last element is separated by "und".
 
         Meine Katze mag Fisch, mein Hund mag Knochen und mein Pferd mag Gras.
+
+If you want to use another conjunction than "und", for instnace "oder", you can specify this with:
+
+        c.setConjunction("oder");
 
 ## Subordinate clauses 
 
