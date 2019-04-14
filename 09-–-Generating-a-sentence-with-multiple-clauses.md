@@ -37,7 +37,7 @@ In order to add a subordinate clause to a main clause, simply add the subordinat
 
 The output is:
 
-        Die Sonne schneint, während es regnet.
+        Die Sonne scheint, während es regnet.
 
  If "und" is set as complementiser, no comma is added:
 
