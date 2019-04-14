@@ -20,6 +20,10 @@ or set
 
 to the noun.
 
+### Nouns in genitive, dative and accusative
+
+Please refer to chapter [07 – Setting the grammatical case](https://github.com/krlx/simpleNLGgerman/wiki/07-%E2%80%93-Setting-the-grammatical-case) in this tutorial to see how the grammatical case can be set.
+
 ### Proper nouns
 For all proper nouns, as for example company names, please set the corresponding feature to the `NounPhrase`:
 
