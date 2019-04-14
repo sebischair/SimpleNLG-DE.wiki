@@ -7,7 +7,7 @@ As in German, words are inflected differently according to their grammatical cas
     * Either, you set the ``NounPhrase`` which should be in dative as an indirect object to the whole sentence: ``sentence.setIndirectObject(noun);``
     * Or, you set, analogeously to genitive, dative as a feature to a ``NounPhrase``: ``noun.setFeature(InternalFeature.CASE, DiscourseFunction.INDIRECT_OBJECT);``
 
-* **Akkusative**: The same 2 options as for dative are also given for genitive:
+* **Accusative**: The same 2 options as for dative are also given for genitive:
     * Either, you set the ``NounPhrase`` which should be in akkusative as an direct object to the whole sentence: ``sentence.setObject(noun);``
     * Or, you set, analogeously to genitive, akkusative as a feature to a ``NounPhrase``: ``noun.setFeature(InternalFeature.CASE, DiscourseFunction.OBJECT);``
 
