@@ -13,7 +13,13 @@ The following modifications can be applied to change the form of a verb:
 See the chapter [07 - Setting the tense](https://github.com/krlx/simpleNLGgerman/wiki/07-%E2%80%93-Setting-the-tense) of this Wiki on how to change the tense of your verb/sentence.
 
 ### Passive
-To realise a sentence with Stative Passive (Zustandspassiv), e.g. "Das Fahrrad ist abgeschlossen.", set     	`verb.setFeature(Feature.PASSIVE, true);`. To realise a sentence with Agentive Passive (Vorgangspassiv, e.g. "Das Fahrrad wird abgeschlossen.", set additionally `verb.setFeature(Feature.PROGRESSIVE, true);`.
+To realise a sentence with Stative Passive (Zustandspassiv), e.g. "Das Fahrrad ist abgeschlossen.", set     	
+
+`verb.setFeature(Feature.PASSIVE, true);`. 
+
+To realise a sentence with Agentive Passive (Vorgangspassiv, e.g. "Das Fahrrad wird abgeschlossen.", set additionally 
+
+`verb.setFeature(Feature.PROGRESSIVE, true);`.
 
 You can either apply `setFeature(Feature.PASSIVE, true);` to the whole sentence or to the VerbPhrase only, which will result in different word order:
 
