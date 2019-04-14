@@ -41,9 +41,14 @@ For those familiar with the terminology of natural language generation (NLG), Si
 [1] Agreement describes how a word’s form sometimes depends on other words that appear with it in a sentence. For example you don’t say "I is" in English, because "is" cannot be used when the subject is "I". The word "is" is said not to agree with the word "I". The correct form is "I am", even though the verb still has the same function and basic meaning."
 
 ## Tutorial table of contents
-* [1 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/01-%E2%80%93-Build-your-first-sentence)
+* [01 - Build your first sentence](https://github.com/krlx/simpleNLGgerman/wiki/01-%E2%80%93-Build-your-first-sentence)
 * [02 – Verbs](https://github.com/krlx/simpleNLGgerman/wiki/02-%E2%80%93-Verbs)
 * [03 – Nouns & Articles](https://github.com/krlx/simpleNLGgerman/wiki/03-%E2%80%93-Nouns-&-Articles)
 * [04 – Modifiers: Adjectives, adverbs, etc.](https://github.com/krlx/simpleNLGgerman/wiki/04-%E2%80%93-Modifiers:-Adjectives,-adverbs,-etc.)
+* [05 – Complements](https://github.com/krlx/simpleNLGgerman/wiki/05-%E2%80%93-Complements)
+* [06 – Prepositional phrases](https://github.com/krlx/simpleNLGgerman/wiki/06-%E2%80%93-Prepositional-phrases)
+* [07 – Setting the grammatical case](https://github.com/krlx/simpleNLGgerman/wiki/07-%E2%80%93-Setting-the-grammatical-case)
+* [08 – Setting the tense](https://github.com/krlx/simpleNLGgerman/wiki/08-%E2%80%93-Setting-the-tense)
+* [09 – Generating a sentence with multiple clauses](https://github.com/krlx/simpleNLGgerman/wiki/09-%E2%80%93-Generating-a-sentence-with-multiple-clauses)
 * []()
 * []()
