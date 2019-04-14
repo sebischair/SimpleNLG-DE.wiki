@@ -18,7 +18,7 @@ Once you have stipulated what the content of your sentence will be and expressed
 5. Inserted the appropriate whitespace between the words of the sentence.
 6. Put a period at the end of the sentence.
 
-As you can see, SimpleNLG will not choose particular words for you: you will need to specify the words you want to appear in the output and their parts of speech. What SimpleNLG’s library of classes will do for you is create a grammatically correct sentence from the parts of speech you have provided it with. SimpleNLG automates some of the more mundane tasks that all natural language generation (NLG) systems need to perform. (For more information on NLG, see Appendix A). Tasks such as:
+As you can see, SimpleNLG will not choose particular words for you: you will need to specify the words you want to appear in the output and their parts of speech. What SimpleNLG’s library of classes will do for you is create a grammatically correct sentence from the parts of speech you have provided it with. SimpleNLG automates some of the more mundane tasks that all natural language generation (NLG) systems need to perform:
 
 ### Orthography:
 
