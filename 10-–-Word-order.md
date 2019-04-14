@@ -1,1 +1,2 @@
-In German, there are several correct word orders in a sentence.
+In German, there are several correct word orders in a sentence. SimpleNLG German places the dative object by default before the accusative object.
+If an accusative before the dative object is needed, dative case can be set to a noun phrase and afterwards, this dative noun phrase can be set as a post-modifier to the accusative object.
