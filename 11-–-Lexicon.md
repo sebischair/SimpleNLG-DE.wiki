@@ -17,7 +17,7 @@ If you want, you can additionally add your own lexicon containing domain-specifi
         realiser = new Realiser(lexicon);
 
 ## Lexicon structure
-Below, you can see how SimpleNLG's default lexicon is structured with some sample entries. If you want to add a lexicon with your own words, please use the same XML-tags for your lexicon to work properly. You do not have to specify all tags given in the example, just if you add them, name them consistent to the default lexicon.
+Below, you can see how SimpleNLG's default lexicon is structured with some sample entries. If you want to add a lexicon with your own words, please use the same XML-tags for your lexicon to work properly. You do not have to specify all tags given in the example, but if you add them, name them consistent to the default lexicon.
 
         <?xml version='1.0' encoding='UTF-8'?>
         <lexicon>
