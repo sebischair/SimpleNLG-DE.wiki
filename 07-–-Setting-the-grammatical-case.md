@@ -1,4 +1,4 @@
-As in German, words are inflected differently according to their grammatical case, it can be set by the user.
+As in German, words are inflected differently according to their grammatical case, the case can be set by the user.
 
 * **Nominative**: Default case
 * **Genitive**: ``noun.setFeature(InternalFeature.CASE, DiscourseFunction.GENITIVE);`` to a ``NounPhrase``
