@@ -36,7 +36,7 @@ The output is:
 
         Die Sonne schneint, während es regnet.
 
-By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während". If "und" is set as complementiser, the comma is removed. The ourput to:
+By default, a clause set as a complement to another clause is added with a preceding comma. The comma is kept when a complementiser requiring a preceding comma is set, for instance "während". If "und" is set as complementiser, the comma is removed:
 
         SPhraseSpec p = nlgFactory.createClause("die Hund", "bellen");
         SPhraseSpec q = nlgFactory.createClause("die Katze", "miauen");
