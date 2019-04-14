@@ -29,7 +29,7 @@ If you want a verb to be reflexive, add the reflexive pronoun before the verb in
 
 
 ### Modal verbs
-Add second verb as postModifier, e.g. "sollen" as verb, "kommen" as postModifier. Modal verbs are currently only available in present tense.
+Add the second verb as postModifier, e.g. "sollen" as verb, "kommen" as postModifier. Modal verbs are currently only available in present tense.
 
 ### Separable verbs
 A verb can be both separable and not separable for the same sentence, depending on the desired sense. Thus, the verb "überziehen" ("to cover") can be used as a separable ("Der Sturm zog über die Stadt.", "The storm passed over the city.") or as a non-separable verb ("Der Sturm überzog die Stadt.", "The storm covered the city."). The user has to state which verb form is required. The non-separable version can be forced by setting `setFeature(Feature.SEPARABLE_VERB, false);`
