@@ -16,7 +16,7 @@ The `CoordinatedPhraseElement c` object can then be realised as a sentence:
         String output = realiser.realiseSentence(c);
         System.out.println(output);
 
-If you do not supply a conjunction using the method `setConjunction`, the conjunction ‘and’ will automatically be used because it is the default. In this case, the resulting sentence would be:
+If you do not supply a conjunction using the method `setConjunction`, the conjunction ‘und’ will automatically be used because it is the default. In this case, the resulting sentence would be:
 
         Meine Katze mag Fisch, mein Hund mag Knochen und mein Pferd mag Gras.
 
