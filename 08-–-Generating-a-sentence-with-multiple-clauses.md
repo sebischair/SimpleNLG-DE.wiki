@@ -47,7 +47,8 @@ By default, a clause set as a complement to another clause is added with a prece
         String output = realiser.realiseSentence(p);
         System.out.println(output);
 
-is, for instance:
+The output here is:
+
         Der Hund bellt und die Katze miaut.
 
 Without
