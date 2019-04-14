@@ -22,7 +22,7 @@ public class MyClass {
 Now, the setup is done and we can proceed with building the first sentence.
 
 ### Create a simple sentence
-SimpleNLG offers several ways of building sentences. The simplest one consists of so called "canned text", meaning the string should be just realised as it is. An example for a canned text can be seen below. The only thing SimpleNLG would do here is to capitalise the 1st character and to terminate the sentence with a period.
+SimpleNLG offers several ways of building sentences. The simplest one consists of so called "canned text", meaning the string should be just realised as it is. An example for a canned text can be seen below. The only thing SimpleNLG does here is to capitalise the 1st character and to terminate the sentence with a period.
 
 ```
 NLGElement sentence = nlgFactory.createSentence("der Hund ist glücklich");
