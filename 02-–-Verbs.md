@@ -21,8 +21,6 @@ To realise a sentence with Agentive Passive (Vorgangspassiv, e.g. "Das Fahrrad w
 
 `verb.setFeature(Feature.PROGRESSIVE, true);`.
 
-You can either apply `setFeature(Feature.PASSIVE, true);` to the whole sentence or to the VerbPhrase only, which will result in different word order:
-
 Passive is available in present and preterite tense.
 
 ### Reflexive verbs
