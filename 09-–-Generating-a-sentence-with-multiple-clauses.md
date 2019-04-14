@@ -26,7 +26,7 @@ If you want to use another conjunction than "und", for instance "oder", you can 
 
 In order to add a subordinate clause to a main clause, simply add the subordinate clause as a complement. By default, a clause set as a complement to another clause is added with a preceding comma. Optional, you can specify a complementiser, such as "während" in the following example:
 
-        SPhraseSpec p = nlgFactory.createClause("die Sonne", "schneinen");
+        SPhraseSpec p = nlgFactory.createClause("die Sonne", "scheinen");
         SPhraseSpec q = nlgFactory.createClause("es", "regnen");
         
         q.setFeature(Feature.COMPLEMENTISER, "während");
