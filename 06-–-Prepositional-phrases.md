@@ -1,4 +1,4 @@
-Prepositional phrases, for instance "im Park", work exactly the same as in SimpleNLG English. Two ways of constructing a prepositional phrase exist. Either, the prepositional phrase can be added as a whole, as a complement to the sentence:
+Prepositional phrases, for instance "im Park", work exactly the same as in SimpleNLG English. Two ways of constructing a prepositional phrase exist. Either, the prepositional phrase can be added as a whole as a complement to the sentence:
 ```
 sentence.addComplement("in dem Park");
 ```
