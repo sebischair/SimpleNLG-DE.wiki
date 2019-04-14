@@ -2,9 +2,9 @@
 
 One way of generating a sentence with multiple clauses is to use the SimpleNLG class `CoordinatedPhraseElement`.
 
-        SPhraseSpec s1 = nlgFactory.createClause("my cat", "like", "fish");
-        SPhraseSpec s2 = nlgFactory.createClause("my dog", "like", "big bones");
-        SPhraseSpec s3 = nlgFactory.createClause("my horse", "like", "grass");
+        SPhraseSpec s1 = nlgFactory.createClause("meine Katze", "mögen", "Fisch");
+        SPhraseSpec s2 = nlgFactory.createClause("mein Hund", "mögen", "Knochen");
+        SPhraseSpec s3 = nlgFactory.createClause("mein Pferd", "mögen", "Gras");
 
         CoordinatedPhraseElement c = nlgFactory.createCoordinatedPhrase();
         c.addCoordinate(s1);
